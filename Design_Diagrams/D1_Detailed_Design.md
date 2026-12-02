@@ -259,7 +259,3 @@ Comparison & \texttt{detection\_results.csv} (I5 schema above) & \texttt{compari
 **Data storage (CSV):** Both team members are comfortable with the format (team skill fit). CSV requires no license and no server (licensing). It is universally supported and readable with any text editor or spreadsheet tool (community support). At \textasciitilde{}200 rows, a single pandas read takes milliseconds, and every query is one pass (performance). No server infrastructure or hosting is needed (cost and hosting). We considered SQLite and PostgreSQL. At our scale they add no query power that pandas does not already provide, and they introduce a dependency without benefit.
 
 **Dataset (BOSSBase via kagglehub):** BOSSBase is the standard grayscale cover image set used across steganalysis research (community support). Using it makes our detection rates directly comparable to published results. \texttt{kagglehub} downloads and caches the dataset in one call, requires no manual steps, and is Apache 2.0 licensed (licensing, cost). We considered the sample images bundled with scikit-learn as an alternative. That set is too small and not representative of real photographic cover images, which would make our results meaningless against published benchmarks.
-
-## References <!-- nopdf -->
-- [Design D0: High-Level System Design](D0_High_Level_Design.md) <!-- nopdf -->
-- [User Stories and Use Cases](../User_Stories.md) <!-- nopdf -->

@@ -220,22 +220,3 @@ CON-03 & Free-tier tools and datasets only & Stack table licenses; BOSSBase free
 \endgroup
 
 **Reverse check:** All design elements in D0--D2 (C1--C4 components, I1--I5 interfaces, \texttt{common.py} configuration) trace to at least one requirement or constraint above. \texttt{common.py} constants are infrastructure supporting NFR-01 and REQ-01--REQ-06; they are not scope creep.
-
-***
-
-## Advisor Review Record
-
-\begingroup\small
-\begin{longtable}{L{0.21\linewidth} L{0.74\linewidth}}
-\hline
-\textbf{Field} & \textbf{Detail} \\
-\hline
-\endhead
-Advisor & Justin Zhan, CEAS Computer Science \\
-Review date & Pending \\
-Documents reviewed & Pending \\
-Items discussed & Pending \\
-Changes produced & Pending \\
-\hline
-\end{longtable}
-\endgroup
