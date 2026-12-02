@@ -97,13 +97,13 @@ No anticipated expenses
 **Repository:** https://github.com/UCardini/Senior-Design 
 
 **Effort Log:**  
-> Alex (Total hours = ~52hrs):  
+**Alex (Total hours = ~52hrs)**:  
 >  
 > (Assignments 01-12) ~4hrs per assignment * 12 => ~48hrs  
 >  
 > (Assignments 13-16) ~1hrs per assignment * 04 => ~04hrs  
 
-> Carter (Total hours = ~60hrs):  
+**Carter (Total hours = ~60hrs):**   
 >  
 > (Assignments 01-12) ~4hrs per assignment * 12 => ~48hrs  
 >  
