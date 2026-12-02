@@ -48,8 +48,7 @@ header: |
 
 1. Download BOSSBase via `kagglehub.dataset_download("lunan0/bossbase-1-01")`.
 2. Collect the first `N_IMAGES` files matching known image extensions.
-3. For each source image: convert to grayscale, resize to `IMG_SIZE x IMG_SIZE` (LANCZOS), save as both `.png` and `.jpeg` (quality = `JPEG_QUALITY`).
-4. Exit with `SystemExit` if no images are found after download.
+3. For each source image: convert to grayscale, resize to `IMG_SIZE x IMG_SIZE`, save as both `.png` and `.jpeg`.
 
 **Interface (I1 output):**
 
@@ -61,7 +60,6 @@ header: |
 **Error paths:**
 
 * Kaggle auth not configured or network unavailable: `kagglehub` raises; pipeline stops. Subsequent runs use the local cache.
-* Zero images found after download: `SystemExit("C1: no images found under <path>")`.
 
 ---
 
@@ -222,21 +220,12 @@ CON-03 & Free-tier tools and datasets only & N/A & All libraries BSD/Apache/PSF/
 
 **DR-02: stegano (E1a) for PNG, outguess (E1b) for JPEG.** We chose format-appropriate embedders over inline LSB because JPEG compression overwrites LSB-modified pixel values, destroying the payload before detection. Format-aware tools preserve the embedded message across the compression step, producing a valid JPEG vs.\ PNG comparison. We accepted the trade-off of external tool dependencies because they are required for the experiment to be valid.
 
-**DR-03: Flat CSV over SQLite.** We chose CSV files over SQLite because the full dataset fits in memory at \textasciitilde{}200 records and every query is a single pandas pass. We accepted the trade-off of no query language or transactions because they add no value at this scale.
+**DR-03: Flat CSV over SQLite.** We chose CSV files over SQLite because the full dataset fits in memory at \textasciitilde{}200 records and every query is a single pandas pass. We accepted the trade-off of no query language or transactions because they add no value at this scale. kagglehub also requests data in CSV format for their challenges.
 
 **DR-04: BOSSBase over sklearn sample images.** We chose BOSSBase via kagglehub over sklearn's bundled images because BOSSBase is the standard cover set for steganalysis research, making results directly comparable to published benchmarks. We accepted the trade-off of a Kaggle dependency because it is free, one-time, and cached after the first run.
 
-**DR-05: Sequential pipeline over parallel execution.** We chose a sequential C1$\to$C2$\to$C3$\to$C4 runner over parallel stages because the bottleneck at \textasciitilde{}200 images is I/O, not CPU, and sequential execution is simpler to debug. We accepted the trade-off of longer wall time only because it does not matter at our scale.
+**DR-05: Sequential pipeline over parallel execution.** We chose a sequential C1$\to$C2$\to$C3$\to$C4 runner over parallel stages because the bottleneck at \textasciitilde{}200 images is I/O, not CPU, and sequential execution is simpler to debug. We accepted the trade-off of longer wall time only because it does not matter at our current scale.
 
-**DR-06: JPEG quality 90.** We chose quality 90 over lower values because it represents a typical high-quality setting and applies measurable but not aggressive compression, consistent with steganalysis literature. We accepted the trade-off of less visible compression because the goal is a fair baseline, not an adversarial one.
+**DR-06: JPEG quality 90.** We chose quality 90 over lower values because it represents a typical high-quality setting and applies measurable but not aggressive compression, consistent with steganalysis literature. We accepted the trade-off of less visible compression because the goal is a fair baseline for a PoC. When we scale up there will be a range of quality settings.
 
 **DR-07: Grayscale over RGB.** We chose grayscale conversion because BOSSBase is grayscale and most steganalysis literature uses grayscale, which removes chroma subsampling as a confounding variable. We accepted the trade-off of discarding color information because color is not part of the research question.
-
-**DR-08: `common.py` constants over CLI flags.** We chose centralised constants over argparse CLI flags because the pipeline is a research script run by the team, not a tool with external users. We accepted the trade-off of requiring a code edit to change parameters, which is fine for a two-person team.
-
-<!-- *** -->
-<!---->
-<!-- ## Peer Design Review Notes -->
-<!---->
-<!-- | ID | Criterion | Issue | Team | Action | Owner | Priority | Due | -->
-<!-- |---|---|---|---|---|---|---|---| -->

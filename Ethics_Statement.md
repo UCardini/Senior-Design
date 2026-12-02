@@ -20,7 +20,7 @@ Team: Carter Smith, Alex Watts
 
 ## 1. Privacy Summary
 
-This system is a local research pipeline. It has no network connectivity and no user accounts. The only people interacting with the system are the two team members. Source images will be screened for metadata before use; any image containing personal inforomation will be excluded.
+This system is a local research pipeline. It has no network connectivity and no user accounts. The only people interacting with the system are the two team members. Source images will be from kagglehub using BOSSbase. 
 
 \begingroup
 \footnotesize
@@ -137,7 +137,7 @@ Source images & N/A & CC0-1.0 & Permissive & None; attribution optional \\
 
 **Adapted code:** None.
 
-**Datasets:** Source images will be drawn from a freely licensed or public-domain image collection. Any image must be confirmed as public domain or free-use with no redistribution restrictions. Where a suitable licensed dataset is unavailable, images may be synthetically generated. Confirmed image licenses are recorded in `NOTICE` in the repo root.
+**Datasets:** From kagglehub
 
 **Assets:** None.
 
@@ -173,4 +173,3 @@ Reviewed each section; all component selection, interface definitions, and desig
 **Carter Smith** - The architecture, data model, component priorities, and design rationale in all assessed deliverables are my own independent work.
 
 **Alex Watts** - The architecture, data model, component priorities, and design rationale in all assessed deliverables are my own independent work.
-
