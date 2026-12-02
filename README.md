@@ -144,7 +144,8 @@ No anticipated expenses
 ## 10. Appendix
 
 #### References: 
-    #
+* https://www.sigsac.org/ccs/CCS2027/  
+* https://github.com/ACM-CCS-2027/CfP/blob/main/CfP.md  
 
 #### Repository: https://github.com/UCardini/Senior-Design 
 
