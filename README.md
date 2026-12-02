@@ -77,8 +77,8 @@
 > T19: Write conference paper results, discussion, and conclusion sections using C4 output and Mann-Whitney U analysis. Owner: Carter Smith.  
 > T20: Format paper to conference LaTeX template, proofread for consistency, and prepare submission package. Owner: Alex Watts.  
 > Data collection & pipeline (T01-T15) - December 31st, 2026  
-> Paper Writing (T16-T19) - January 11th, 2027  
-> Submission (T20) - January 15th, 2027   
+> Paper Writing (T16-T19) - January 2027
+> Submission (T20) - January 2027
 
 ---
 
