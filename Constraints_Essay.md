@@ -1,5 +1,5 @@
 # Design Constraints Essay
-**Project:** JPEG vs. PNG Steganography 
+**Project:** JPEG vs. PNG Steganography
 **Team:** Carter Smith, Alex Watts
 
 ---
