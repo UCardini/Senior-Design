@@ -38,15 +38,15 @@
     * [D1_Detailed_Design.pdf](./Design_Diagrams/D1_Detailed_Design.pdf)
     * [D2_Detailed_Design.md](./Design_Diagrams/D2_Detailed_Design.md)
     * [D2_Detailed_Design.pdf](./Design_Diagrams/D2_Detailed_Design.pdf)
-* [Ethics_Statement.md](./Ethics_Statement.md)
-* [Ethics_Statement.pdf](./Ethics_Statement.pdf)
-* [Requirements_Document.md](./Requirements_Document.md)
-* [Requirements_Document.pdf](./Requirements_Document.pdf)
-* [Technical_Specification.md](./Technical_Specification.md)
-* [Technical_Specification.pdf](./Technical_Specification.pdf)
+* [./Ethics_Statement.md](./Ethics_Statement.md)
+* [./Ethics_Statement.pdf](./Ethics_Statement.pdf)
+* [./Requirements_Document.md](./Requirements_Document.md)
+* [./Requirements_Document.pdf](./Requirements_Document.pdf)
+* [./Technical_Specification.md](./Technical_Specification.md)
+* [./Technical_Specification.pdf](./Technical_Specification.pdf)
 * [./Tasklist.md](./Tasklist.md)
-* [Test_Plan.md](./Test_Plan.md)
-* [User_Stories.md](./User_Stories.md)
+* [./Test_Plan.md](./Test_Plan.md)
+* [./User_Stories.md](./User_Stories.md)
 
 ***
 
