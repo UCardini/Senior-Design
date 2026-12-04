@@ -269,9 +269,9 @@ T20: Format paper to conference LaTeX template, proofread for consistency, and p
 
 > Moving the team from shared files to a GitHub workflow with Markdown and LaTeX in Week 10 fixed most of our continuity and versioning errors and is the decision I am most proud of. In hindsight, I kept shifting the project's scope to fit course requirements; starting the full project at full scope early in the semester would have let us compose more detailed design documents to present for this course.
 
-**Alex Watts:** 
+**Alex Watts:**
 
-> `TODO`
+> I did a great deal of initial document drafting, but overall played a much more supporting role in this project, which I did quite well with. Looking back on the last semester, I wish I had discussed more in depth about distribution of work and where each of us did best. If we had discussed these more in depth, I believe I could have been much more of an asset in the overarching project and idea forming.
 
 ---
 
