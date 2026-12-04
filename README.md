@@ -91,16 +91,9 @@
 * [Technical_Specification.md](./Technical_Specification.md)  
 * [Technical_Specification.pdf](./Technical_Specification.pdf)  
 
-* [Test_Plan.md](./Test_Plan.md)  
+#### Test Plan and User Stories:
 * [User_Stories.md](./User_Stories.md)  
-
-### [User Stories](./User_Stories.md)
-
-**US-01 (primary):** As a digital forensics analyst, I want to know if hidden messages are harder to detect in JPEG images than within PNG images, so that I know which images are vulnerable.
-
-**US-02 (secondary):** As an image security researcher, I want to see detection results for JPEG and PNG images side by side, so that I can decide which format to use in my demonstration.
-
-**US-03 (hidden):** As a security software developer, I want to know which file type hides information better, so that I can make systems check those files more closely.
+* [Test_Plan.md](./Test_Plan.md)  
 
 ### [Traceability Matrix (written within full technical specification document)](./Technical_Specification.pdf)
 
@@ -120,6 +113,14 @@
 | CON-02 | Dual-use handling | D2: G2 logging | Planned | TC-08 |
 | CON-03 | Local, Python, zero cost | D0: pipeline pattern | Designed | TC-09 |
 
+
+### [User Stories](./User_Stories.md)
+
+**US-01 (primary):** As a digital forensics analyst, I want to know if hidden messages are harder to detect in JPEG images than within PNG images, so that I know which images are vulnerable.
+
+**US-02 (secondary):** As an image security researcher, I want to see detection results for JPEG and PNG images side by side, so that I can decide which format to use in my demonstration.
+
+**US-03 (hidden):** As a security software developer, I want to know which file type hides information better, so that I can make systems check those files more closely.
 
 ---
 
