@@ -62,7 +62,7 @@
 
 * Assignment: Detailed System Design, Part 1 (Design D1)
 
-* Time Commited: ~6hrs
+* Time Commited: ~4hrs
 
 * Contributions: Full initial doc
 
@@ -72,7 +72,7 @@
 
 * Assignment: Detailed System Design, Part 2 (Design D2) and Peer Review Notes
 
-* Time Commited: ~6hrs
+* Time Commited: ~4hrs
 
 * Contributions: Full initial doc
 
@@ -118,7 +118,7 @@
 
 * Assignment: Ethics and Responsible-Use Statement
 
-* Time Commited: ~2hrs editing, ~6hrs helping with alterations
+* Time Commited: ~4hrs editing, ~6hrs helping with alterations
 
 * Contributions: Editing
 
@@ -130,7 +130,7 @@
 
 * Assignment: Team Oral Presentation, Recorded Video, and Peer Reviews & Presentation Draft and Documented Advisor Feedback
 
-* Time Commited: ~6hrs
+* Time Commited: ~4hrs
 
 * Contributions: Diagrams, slide content, finalizing slides
 
@@ -152,13 +152,13 @@
 
 * Assignment: Design Report, Design Notebook, and Team and Self Assessment & ABET Teamwork Survey
 
-* Time Commited: ~6hrs
+* Time Commited: ~1hrs
 
 * Contributions: Helped to Consolodate Information and Verify
 
 * Blocks: Retroactive cleanup and housekeeping
 
-Total Hours: ~60hrs
+Total Hours: ~52hrs
 
 Summary:
-> Contributions were split amongs Carter and myself randomly while being collaborative- though the work was primarily done by one of us and reviewed by the other. This was done in Discord and through sending files back and forth. Collaboration was greatly limited by this workflow until Carter made adjustments to increase it's efficacy and begin working more closely with GitHub. Thanks to this, I was able to follow his much better workflow. The coursework seemed more tailored to well composed projects rather than a experiment and academic paper. The choice was made rather late to only include the experimental (PoC) pipeline, though it may become more robust as the experiment gets larger. The paper is dictated by the experiments we run and we won't know what the paper needs until we're already writing it.
+> Our work was split based on availability, ideas, and overall very randomly. I would often either draft, edit, or review depending on who got to start first. We communicated and shared files primarily on discord. Once we got the Google Drive and GitHub started up however, our workflow gradually smoothened thanks to Carter's work. It was troubling, however, aligning the work assigned to us with our actual project since it seemed to be aimed more towards practical applications rather than experimenting with theory in papers. Though we did originally consider making a usable aspect of the project, we decided to focus on the experiment due to the rapidly approaching deadlines. In the end, it seems our experiment will need to rapidly expand to get usable data, so our software may become more robust regardless. Once we get this data, ideally our paper should fall into place shortly after.
