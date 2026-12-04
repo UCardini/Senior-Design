@@ -5,7 +5,6 @@ date: 2026-11-11
 due: "2026-11-12"
 assignment: "Assignment 11 - Ethics and Responsible-Use Statement"
 autopdf: true
-pdfdir: pdfs
 header: |
   \usepackage[margin=1in]{geometry}
   \usepackage{longtable}

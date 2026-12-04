@@ -17,6 +17,38 @@
 
 ---
 
+* [./README.md](./README.md)
+* [./Project-Description.md](./Project-Description.md)
+* [./Constraints_Essay.md](./Constraints_Essay.md)
+* [./Team_Contract.md](./Team_Contract.md)
+* [./approval.png](./approval.png)
+* [./Alex-Watts-Professional-Bio.md](./Alex-Watts-Professional-Bio.md)
+* [./Carter-Smith-Professional-Bio.md](./Carter-Smith-Professional-Bio.md)
+* [./notebooks/](./notebooks/)
+    * [smith_notebook.md](./notebooks/smith_notebook.md)
+    * [watts_notebook.md](./notebooks/watts_notebook.md)
+* [./Presentation/](./Presentation/)
+    * [Run_Sheet.md](./Presentation/Run_Sheet.md)
+    * [JPEG-vs-PNG-Steganography_Presentation_Final.pdf](./Presentation/JPEG-vs-PNG-Steganography_Presentation_Final.pdf)
+* [./Design_Diagrams/](./Design_Diagrams/)
+    * [D0_High_Level_Design.md](./Design_Diagrams/D0_High_Level_Design.md)
+    * [D0_High_Level_Design.pdf](./Design_Diagrams/D0_High_Level_Design.pdf)
+    * [D1_Detailed_Design.md](./Design_Diagrams/D1_Detailed_Design.md)
+    * [D1_Detailed_Design.pdf](./Design_Diagrams/D1_Detailed_Design.pdf)
+    * [D2_Detailed_Design.md](./Design_Diagrams/D2_Detailed_Design.md)
+    * [D2_Detailed_Design.pdf](./Design_Diagrams/D2_Detailed_Design.pdf)
+* [Ethics_Statement.md](./Ethics_Statement.md)
+* [Ethics_Statement.pdf](./Ethics_Statement.pdf)
+* [Requirements_Document.md](./Requirements_Document.md)
+* [Requirements_Document.pdf](./Requirements_Document.pdf)
+* [Technical_Specification.md](./Technical_Specification.md)
+* [Technical_Specification.pdf](./Technical_Specification.pdf)
+* [./Tasklist.md](./Tasklist.md)
+* [Test_Plan.md](./Test_Plan.md)
+* [User_Stories.md](./User_Stories.md)
+
+***
+
 ## 1. Team and Abstract
 
 **Team:** Carter Smith, Alex Watts  
@@ -38,18 +70,28 @@
 
 ## [3. User Stories and Design Diagrams](./Design_Diagrams/)
 
-* [Design_Diagrams/](./Design_Diagrams/)
-    * [D0_High_Level_Design.md](./Design_Diagrams/D0_High_Level_Design.md)
-    * [D0_High_Level_Design.pdf](./Design_Diagrams/D0_High_Level_Design.pdf)
-    * [D1_Detailed_Design.md](./Design_Diagrams/D1_Detailed_Design.md)
-    * [D1_Detailed_Design.pdf](./Design_Diagrams/D1_Detailed_Design.pdf)
-    * [D2_Detailed_Design.md](./Design_Diagrams/D2_Detailed_Design.md)
-    * [D2_Detailed_Design.pdf](./Design_Diagrams/D2_Detailed_Design.pdf)
-* [Requirements_Document.md](./Requirements_Document.md)
-* [Technical_Specification.md](./Technical_Specification.md)
-* [Technical_Specification.pdf](./Technical_Specification.pdf)
-* [Test_Plan.md](./Test_Plan.md)
-* [User_Stories.md](./User_Stories.md)
+#### High-Level System Design:
+* [D0_High_Level_Design.md](./Design_Diagrams/D0_High_Level_Design.md)  
+* [D0_High_Level_Design.pdf](./Design_Diagrams/D0_High_Level_Design.pdf)  
+
+#### Detailed System Design, Part 1 (Design D1):
+* [D1_Detailed_Design.md](./Design_Diagrams/D1_Detailed_Design.md)  
+* [D1_Detailed_Design.pdf](./Design_Diagrams/D1_Detailed_Design.pdf)  
+
+#### Detailed System Design, Part 2 (Design D2):  
+* [D2_Detailed_Design.md](./Design_Diagrams/D2_Detailed_Design.md)  
+* [D2_Detailed_Design.pdf](./Design_Diagrams/D2_Detailed_Design.pdf)  
+
+#### Requirements Document:    
+* [Requirements_Document.md](./Requirements_Document.md)  
+* [Requirements_Document.pdf](./Requirements_Document.pdf)  
+
+#### Technical Specification Document:    
+* [Technical_Specification.md](./Technical_Specification.md)  
+* [Technical_Specification.pdf](./Technical_Specification.pdf)  
+
+* [Test_Plan.md](./Test_Plan.md)  
+* [User_Stories.md](./User_Stories.md)  
 
 ### [User Stories](./User_Stories.md)
 

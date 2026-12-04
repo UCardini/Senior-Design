@@ -5,7 +5,6 @@ date: 2026-10-08
 due: "2026-10-08"
 assignment: "Assignment 06 - Detailed System Design, Part 1 (Design D1)"
 autopdf: true
-pdfdir: pdfs
 header: |
   \usepackage[margin=1in]{geometry}
   \usepackage{tikz}

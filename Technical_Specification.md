@@ -5,7 +5,6 @@ date: 2026-11-18
 due: "2026-10-30"
 assignment: "Assignment 09 - Requirements Document and Technical Specification"
 autopdf: true
-pdfdir: pdfs
 header: |
   \usepackage[margin=1in]{geometry}
   \usepackage{longtable}
