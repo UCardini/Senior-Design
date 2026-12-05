@@ -1,20 +1,20 @@
 # Alex Watts Notebook
 
-**Week 01**
+## Week 01
 
 * Assignment: 1 - Professional Biography
 
-* Time Commited: ~2hrs
+* Time Commited: ~2 hours
 
 * Contributions: Wrote my biography
 
 ***
 
-**Week 02**
+## Week 02
 
 * Assignment: Team Formation and Project Description
 
-* Time Commited: ~2hrs
+* Time Commited: ~2 hours
 
 * Contributions: Putting details in Excel
 
@@ -22,11 +22,11 @@
 
 ***
 
-**Week 03**
+## Week 03
 
 * Assignment: Advisor Selection and Design Constraints Essay
 
-* Time Commited: ~2hrs
+* Time Commited: ~2 hours
 
 * Contributions: Emails, meetings, eventually got an advisor.
 
@@ -34,103 +34,103 @@
 
 ***
 
-**Week 04**
+## Week 04
 
 * Assignment: User Stories and Use Cases
 
-* Time Commited: ~4hrs
+* Time Commited: ~4 hours
 
 * Contributions: Initial draft, finalizing
 
-* Blocks: Course applicablility to Academic paper Senior Design project
+* Blocks: Coursework applicablility to Academic Paper SDP
 
 ***
 
-**Week 05**
+## Week 05
 
 * Assignment: High-Level System Design (Design D0)
 
-* Time Commited: ~4hrs
+* Time Commited: ~4 hours
 
 * Contributions: Graphs, review
 
-* Blocks: Course applicablility to Academic paper Senior Design project
+* Blocks: Coursework applicablility to Academic Paper SDP
 
 ***
 
-**Week 06**
+## Week 06
 
 * Assignment: Detailed System Design, Part 1 (Design D1)
 
-* Time Commited: ~4hrs
+* Time Commited: ~4 hours
 
 * Contributions: Full initial doc
 
+* Blocks: Coursework applicablility to Academic Paper SDP
+
 ***
 
-**Week 07**
+## Week 07
 
 * Assignment: Detailed System Design, Part 2 (Design D2) and Peer Review Notes
 
-* Time Commited: ~4hrs
+* Time Commited: ~4 hours
 
 * Contributions: Full initial doc
 
+* Blocks: Coursework applicablility to Academic Paper SDP
+
 ***
 
-**Week 08**
+## Week 08
 
 * Assignment: Task List, Milestones, Timeline, and Effort Matrix
 
-* Time Commited: ~4hrs
+* Time Commited: ~4 hours
 
 * Contributions: Finalizing, editing
 
-* Blocks: Course applicablility to Academic paper Senior Design project
+* Blocks: Coursework applicablility to Academic Paper SDP
 
 ***
 
-**Week 09**
+## Week 09
 
 * Assignment: Requirements Document and Technical Specification Document
 
-* Time Commited: ~4hrs
+* Time Commited: ~4 hours
 
 * Contributions: Reviewing
 
-* Blocks: Course applicablility to Academic paper Senior Design project
-
 ***
 
-**Week 10**
+## Week 10
 
 * Assignment: Test and Validation Plan Draft
 
-* Time Commited: ~4hrs
+* Time Commited: ~4 hours
 
-* Contributions: Editing, reviewing
-
-* Blocks: Course applicablility to Academic paper Senior Design project
+* Contributions: Reviewing
 
 ***
 
-**Week 11**
+## Week 11
 
 * Assignment: Ethics and Responsible-Use Statement
 
-* Time Commited: ~4hrs editing, ~6hrs helping with alterations
+* Time Commited: ~4 hours
 
-* Contributions: Editing
+* Contributions: Initial draft
 
 * Blocks: Workflow
 
 ***
 
-**Week 12**
+## Week 12
 
 * Assignment: Team Oral Presentation, Recorded Video, and Peer Reviews & Presentation Draft and Documented Advisor Feedback
 
-* Time Commited: ~4hrs
+* Time Commited: ~4 hours
 
 * Contributions: Diagrams, slide content, finalizing slides
 
@@ -138,25 +138,25 @@
 
 ***
 
-**Week 13**
+## Week 13
 
 * Assignment: Project Advisor Assessments
 
-* Time Commited: ~1hrs
+* Time Commited: 0 hours
 
-* Contributions: Initialized email conversation with advisor
+* Contributions: N/A
 
 ***
 
-**Week 14**
+## Week 14
 
 * Assignment: Design Report, Design Notebook, and Team and Self Assessment & ABET Teamwork Survey
 
-* Time Commited: ~1hrs
+* Time Commited: ~1 hour
 
 * Contributions: Helped to Consolodate Information and Verify
 
-* Blocks: Retroactive cleanup and housekeeping
+* Blocks: Retroactive document/markdown
 
 Total Hours: ~52hrs
 
